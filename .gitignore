@@ -1,0 +1,19 @@
+# === Data & Datasets ===
+# Blocks the raw data folder and any split CSV files generated during validation
+dataset/
+*.csv
+
+# === Model Weights & Artifacts ===
+*.pth
+*.pkl
+*.h5
+
+# === Python Environment & Cache ===
+# Blocks internal python cache files generated when running your scripts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# === IDE Config ===
+.idea/
+.vscode/
